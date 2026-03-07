@@ -9,6 +9,33 @@ Originating from the French West Indies 🥥, I've spent the last **8 years** cr
 * 🧠 **Specialty:** Bridging the gap between **Senior Front-End (React/Next)** and **AI Automation**.
 * 🛠️ **Strategy:** A product-first mindset inherited from my **CTO** experience.
 
+
+---
+
+### 🏗️ My Playground
+
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/storybook/storybook-original.svg" height="40" alt="storybook logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" height="40" alt="nestjs logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="40" alt="jest logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
+</div>
+
 ---
 
 ### 🏛 Trusted by the Best
@@ -17,17 +44,8 @@ I've built critical solutions for major organizations:
 
 ---
 
-### 🏗️ My Playground
-
-**The Stack** ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript) ![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css)
-
-**The Intelligence** ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-blueviolet?style=for-the-badge) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai) ![n8n](https://img.shields.io/badge/n8n-FF6D5A?style=for-the-badge&logo=n8n) ![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge)
-
----
-
 ### 🚧 Currently Cooking
-[**Scanorr**](https://scanorr.app/) – AI-powered Real Estate automation. 
-It's live, but so exclusive it’s currently behind a velvet rope. **[Join the waitlist](https://scanorr.app/)** for a VIP backstage pass! 🎟️✨
+[**Scanorr**](https://scanorr.app/) – AI-powered Real Estate automation. **[Join the waitlist](https://scanorr.app/)** for a VIP backstage pass! 🎟️✨
 
 ---
 
