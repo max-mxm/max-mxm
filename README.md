@@ -2,7 +2,7 @@
 
 > **"I turn complexity into simplicity. AI and code are just my tools."**
 
-### 🌴 From the Tropics to Paris Tech
+### 🌴 From the Tropics to 🗼Paris Tech
 Originating from the French West Indies 🥥, I've spent the last **8 years** crafting fluid and intuitive digital experiences. My goal: making complex systems feel natural.
 
 * 🚀 **Philosophy:** Tech should solve problems, not create them.
@@ -50,4 +50,14 @@ I've built critical solutions for major organizations:
 ---
 
 ### 📫 Let's build something simple
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/maxime-morellon-7a9403112) [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox)](https://maxime-morellon.dev)
+<div align="center">
+  <a href="www.linkedin.com/in/maxime-morellon-7a9403112" target="_blank">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="70" height="40" alt="linkedin logo"  />
+  </a>
+  <a href="morellon.maxime@gmail.com" target="_blank">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="70" height="40" alt="gmail logo"  />
+  </a>
+  <a href="https://x.com/MaximeMore1301" target="_blank">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="70" height="40" alt="twitter logo"  />
+  </a>
+</div>
