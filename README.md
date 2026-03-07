@@ -38,12 +38,6 @@ Originating from the French West Indies 🥥, I've spent the last **8 years** cr
 
 ---
 
-### 🏛 Trusted by the Best
-I've built critical solutions for major organizations:
-**Airbus** | **TotalEnergies** | **Ministry of Interior** | **Ministry of Defense**
-
----
-
 ### 🚧 Currently Cooking
 [**Scanorr**](https://scanorr.app/) – AI-powered Real Estate automation. **[Join the waitlist](https://scanorr.app/)** for a VIP backstage pass! 🎟️✨
 
