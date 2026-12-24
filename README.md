@@ -1,6 +1,6 @@
 <h1 align="center">🌴 Maxime Morellon</h1>
 
-<h3 align="center">"I turn complexity into simplicity.<br>AI and code are just my tools."</h3>
+<h3 align="center">"I turn complexity into simplicity. AI and code are just my tools."</h3>
 
 <p align="center">
 <a href="https://maximemorellon.dev"><img src="https://img.shields.io/badge/Website-E8533A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
@@ -16,8 +16,8 @@ Nine years of shipping software. Today, I put AI agents to work.
 </p>
 
 ```diff
-- Then: TypeScript, React, Next.js                                                          
-+ Now:  agents that write it with me                                                        
+- TypeScript, React, Next.js  
++ agents that write it with me
 ```
 
 ## 🚀 What I build
@@ -36,59 +36,34 @@ Small tools, open source:
 
 ## 🔧 Complexity in, simplicity out
 
-<table align="left"><tr><td>
-
-<p><img src="https://img.shields.io/badge/Token%20bills-7C5CFF?style=for-the-badge" alt="Token bills"></p>
-
 ```diff
-- Raw tool calls         
-+ 69 to 90% fewer tokens 
+@@ Token bills @@
+- raw tool calls              
++ 69 to 90% fewer tokens      
+
+@@ Security updates @@
+- by hand, repo by repo       
++ an agent opens the PR       
++ a human merges it           
+
+@@ Accessibility @@
+- 45% accessible              
++ 83%, for 5M+ accounts       
 ```
-
-Small scripts read the data<br>before the model does.
-
-</td></tr></table>
-<table align="left"><tr><td>
-
-<p><img src="https://img.shields.io/badge/Security%20updates-E8533A?style=for-the-badge" alt="Security updates"></p>
-
-```diff
-- By hand, repo by repo  
-+ An agent opens the PR  
-```
-
-It runs in the CI, and only<br>a human can merge.
-
-</td></tr></table>
-<table align="left"><tr><td>
-
-<p><img src="https://img.shields.io/badge/Accessibility-0B8A8A?style=for-the-badge" alt="Accessibility"></p>
-
-```diff
-- 45% accessible         
-+ 83% accessible         
-```
-
-On a French public service<br>with 5M+ accounts.
-
-</td></tr></table>
-
-<br clear="all">
 
 ## 🤖 How I work in a company
 
 ```mermaid
-%%{init: {"theme": "base", "flowchart": {"rankSpacing": 30, "nodeSpacing": 20, "padding": 12}, "themeVariables": {"fontSize": "16px", "lineColor": "#768390", "edgeLabelBackground": "#ffe3a3"}}}%%
+%%{init: {"theme": "base", "flowchart": {"rankSpacing": 16, "nodeSpacing": 10, "padding": 5}, "themeVariables": {"fontSize": "17px", "lineColor": "#768390"}}}%%
 flowchart LR
-  A[Specify] --> B[Plan] --> C[Implement] --> D[Verify] --> E{{A human decides}} --> F([Merged])
-  D -. redo .-> C
+  A[Spec] --> B[Plan] --> C[Code] --> D[Check] --> E{{Human}} --> F([Merge])
+  D -.-> C
   classDef ai fill:#7c5cff,stroke:#7c5cff,color:#ffffff
   classDef human fill:#ffc845,stroke:#ffc845,color:#1f2328
   classDef done fill:#0b8a8a,stroke:#0b8a8a,color:#ffffff
   class A,B,C,D ai
   class E human
   class F done
-  linkStyle default color:#1f2328
 ```
 
 I start with the process that costs the most. Each agent gets one job, and a person decides what gets merged. When I leave, the team keeps the method.
@@ -101,7 +76,7 @@ At home: <img src="https://img.shields.io/badge/Claude%20Code-E8533A?style=flat-
 ## 🌴 From Guadeloupe to Paris
 
 ```mermaid
-%%{init: {"theme": "base", "gitGraph": {"mainBranchName": "maxime", "mainBranchOrder": 1, "rotateCommitLabel": true}, "themeVariables": {"git0": "#e8533a", "git1": "#0b8a8a", "git2": "#7c5cff", "git3": "#ffc845", "gitBranchLabel0": "#ffffff", "gitBranchLabel1": "#ffffff", "gitBranchLabel2": "#ffffff", "gitBranchLabel3": "#1f2328", "commitLabelColor": "#768390", "commitLabelBackground": "transparent", "commitLabelFontSize": "14px"}}}%%
+%%{init: {"theme": "base", "gitGraph": {"mainBranchName": "maxime", "mainBranchOrder": 1, "rotateCommitLabel": true, "parallelCommits": true}, "themeVariables": {"git0": "#e8533a", "git1": "#0b8a8a", "git2": "#7c5cff", "git3": "#ffc845", "gitBranchLabel0": "#ffffff", "gitBranchLabel1": "#ffffff", "gitBranchLabel2": "#ffffff", "gitBranchLabel3": "#1f2328", "commitLabelColor": "#768390", "commitLabelBackground": "transparent", "commitLabelFontSize": "14px"}}}%%
 gitGraph
   commit id: "hello, world"
   branch capgemini order: 2
